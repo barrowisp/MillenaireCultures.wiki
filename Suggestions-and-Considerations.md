@@ -15,9 +15,7 @@
 > * Identifying the elements to rely on to tie even disparate elements together.
 
 > **Step 1: Making it not like Normans.**
-
 > I decided on two key elements here. The first is complete avoidance of the 45 degree roof. The second is harder, but skipping plaster and plank walls means that it won't ever be mistaken as Norman.
-
 > **Step 3:**
 > The elements I found looking at lots of images of modern recreations in real life and art from back when are 
 >   1: It's all timber - stone almost never shows and there's close to no plaster. 
@@ -26,11 +24,10 @@
 >   4: Balconies - the [Rus](https://en.wikipedia.org/wiki/Rus%27_people) apparently love balconies, most house entrances appear to be up a flight of short or tall stairs to a balcony. 
 >   5: Towers! Standalone, in walls, jutting out of rooves - the Rus also love towers.
 > That's a lot of elements, but that's okay because each building only needs to mix and match a few to feel coherent.
-
 > **Step 2: Reference pictures!**
 > Why does no one aggressively look at reference pictures. You dont ever have to build 1-to-1 but having a whole window open full of images of Rus (or any culture) settlements, houses, clothing, environments, etc to steal little design elements from and try to make them work in game is crucial. Our mind's eye is imperfect, real images reveal nothing but the truth.
 
-### One person's $.02
+### One person's $0.02
 > The mod is grounded solidly in the first half of the 11th century; inspiration in order to fit with the rest, or potentially be integrated into the main mod, has to be sourced mostly from there.
 > Additionally, everything really should be unique.
 > For example, If you went about making Germans, you'd need to heavily avoid the same planks -> plaster -> cobble -> stonebrick with 45 degree roofs that the Normans have trademarked.
