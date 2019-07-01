@@ -6,7 +6,7 @@
 * [Normans](https://github.com/barrowisp/MillenaireCultures/wiki/culture.txt#normans)
 
 ## Parameters
-find at `...\mods\millenaire\help]Cultures.txt`
+find at `...\mods\millenaire\help\Cultures.txt`
 
 List of valid parameters for the culture files:
 
