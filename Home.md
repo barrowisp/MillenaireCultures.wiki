@@ -1,6 +1,6 @@
 Welcome to the MillenaireCultures wiki!
 
-If you placed `millenaire-1.12.2-7.2.0.jar` in the `mods` folder of your Minecraft installation (`C:\Users\<You>\AppData\Roaming\.minecraft\mods`) and launched the game, a couple of new folders were created inside the mods folder: `millenaire` and `millenaire-custom`.
+If you placed `millenaire-1.12.2-7.2.0.jar` in the `mods` folder of your Minecraft installation (`C:\Users\<You>\AppData\Roaming\.minecraft\mods`) and launched the game, a couple of new folders were created inside the mods folder: `millenaire` and `millenaire-custom`.  
 The first of these will be overwritten with each new version of the mod (7.2.1 etc) that you launch.  The second was made specifically for adding content to Millénaire, and is not affected by updates.  There is an example culture already in the `millenaire-custom` folder, but it's also recommended to explore the directory of `millenaire` to see how to structure the directory of your own culture.
 
 Most of Millénaire's specific content directories support putting content in sub-directories.  For example, you could put a building file in `millenaire-custom/cultures/<yournewculture>/buildings/` or directly in `millenaire-custom/cultures/<yournewculture>/`; this choice has no effect on how files behave, and is purely an option for improved organization.
