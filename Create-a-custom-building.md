@@ -1,7 +1,10 @@
 for a new culture
 
-Depending on type of building you might want to add:
+reference this
+[https://millenaire.org/wiki/Guide_on_making_Custom_Buildings](https://millenaire.org/wiki/Guide_on_making_Custom_Buildings)
 
+[next part copied from [https://gitlab.com/Millenaire/Public/wikis/How-to-create-custom-cultures-etc.](https://gitlab.com/Millenaire/Public/wikis/How-to-create-custom-cultures-etc.)]
+Depending on type of building you might want to add:
 
 * Upgrades
 * "Mock blocks"/"control blocks"
@@ -22,5 +25,6 @@ Lone_Buildings
 [I'd like this as a sub-page]
 [https://millenaire.org/wiki/Guide_on_creating_Lone_Buildings](https://millenaire.org/wiki/Guide_on_creating_Lone_Buildings)
 
-
+[this might be obsolete]
+[https://millenaire.org/wiki/Guide_on_exporting_buildings_from_the_game](https://millenaire.org/wiki/Guide_on_exporting_buildings_from_the_game)
 
