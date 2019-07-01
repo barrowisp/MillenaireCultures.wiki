@@ -1,6 +1,9 @@
-Byzantines
-[Indians](https://github.com/barrowisp/MillenaireCultures/wiki/culture.txt#indians)
-Inuits
+* [Byzantines](https://github.com/barrowisp/MillenaireCultures/wiki/culture.txt#byzantines)
+* [Indians](https://github.com/barrowisp/MillenaireCultures/wiki/culture.txt#indians)
+* [Inuits](https://github.com/barrowisp/MillenaireCultures/wiki/culture.txt#inuits)
+* [Japanese](https://github.com/barrowisp/MillenaireCultures/wiki/culture.txt#japanese)
+* [Mayans](https://github.com/barrowisp/MillenaireCultures/wiki/culture.txt#mayans)
+* [Normans](https://github.com/barrowisp/MillenaireCultures/wiki/culture.txt#normans)
 
 ## Byzantines
 `...\mods\millenaire\cultures\byzantines`
