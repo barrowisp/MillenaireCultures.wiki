@@ -1,8 +1,8 @@
-* [Monologs]()
-* [Dialogs]()
+* [Monologs](https://github.com/barrowisp/MillenaireCultures/wiki/Monologs-and-Dialogs---applying-your-culture's-language#villagers-thinking-aloud-during-particular-tasks)
+* [Dialogs](https://github.com/barrowisp/MillenaireCultures/wiki/Monologs-and-Dialogs---applying-your-culture's-language#conversations-between-villagers-meeting-particular-criteria)
 
 ## Villagers thinking aloud during particular tasks
-see culture.sentences.txt
+see `byzantines_sentences.txt`, `indian_sentences.txt`, `inuits_sentences.txt`, etc
 
 ## Conversations between villagers meeting particular criteria
 copied from `Dialogs read-me.txt`
