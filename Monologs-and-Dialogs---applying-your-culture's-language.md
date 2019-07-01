@@ -1,7 +1,10 @@
-## Villagers thinking aloud
+* [Monologs]()
+* [Dialogs]()
+
+## Villagers thinking aloud during particular tasks
 see culture.sentences.txt
 
-## Create conversations in your culture's language
+## Conversations between villagers meeting particular criteria
 copied from `Dialogs read-me.txt`
 
 ### Explanation on dialogues:
