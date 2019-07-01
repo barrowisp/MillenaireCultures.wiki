@@ -10,6 +10,8 @@ reference this
 # Building parameters
 
 # Town halls
+[reference this, but it might be obsolete:]
+[https://millenaire.org/wiki/Guide_on_making_a_Town_Hall](https://millenaire.org/wiki/Guide_on_making_a_Town_Hall)
 
 # Cost of buildings
 
