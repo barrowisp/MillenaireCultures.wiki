@@ -1,0 +1,1 @@
+reference this [https://millenaire.org/wiki/Guide_on_making_Custom_Villages](https://millenaire.org/wiki/Guide_on_making_Custom_Villages)
