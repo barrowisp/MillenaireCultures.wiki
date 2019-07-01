@@ -17,19 +17,22 @@ Instead of overwriting those files, the contents of these files in `mods/millena
 ### Components
 A complete culture will have:
 * at least one type of [village](https://github.com/barrowisp/MillenaireCultures/wiki/Village-design)
-* dialogue in the culture's [language](https://github.com/barrowisp/MillenaireCultures/wiki/Create-conversations-in-your-culture's-language)
-* remarks by villagers thinking aloud (optional)
-* a variety of [buildings](https://github.com/barrowisp/MillenaireCultures/wiki/Building-design)
-* upgrades/improvements to some buildings
-* a few [lone buildings](https://millenaire.org/wiki/Guide_on_making_a_Custom_Culture#Lonebuildings_Folder) either inhabited or empty
-* villagers with clothing that reflects the norms of the era
-* 
-* 
-* 
-* 
+* a variety of [buildings](https://github.com/barrowisp/MillenaireCultures/wiki/Building-design), including at least one town hall
+* [upgrades](https://github.com/barrowisp/MillenaireCultures/wiki/Building-Upgrades)/improvements to some buildings (optional)
+* a few [lone buildings](https://millenaire.org/wiki/Guide_on_making_a_Custom_Culture#Lonebuildings_Folder) whether or not inhabited (optional)
+* [villagers](https://github.com/barrowisp/MillenaireCultures/wiki/Villagers-(%22Millagers%22)) with occupations and clothing that reflect the norms of the era (optional)
+* one or more villagers as [vendors](https://github.com/barrowisp/MillenaireCultures/wiki/Shops) (optional)
+* names for villages and villagers that reflect the culture/language, whether or not representing actual persons/places (optional)
+* [goals](https://github.com/barrowisp/MillenaireCultures/wiki/Goals) for each type of villager
+* remarks ([monologs](https://github.com/barrowisp/MillenaireCultures/wiki/Monologs-and-Dialogs---applying-your-culture's-language#villagers-thinking-aloud-during-particular-tasks)) by villagers thinking aloud (optional)
+* lines of conversation ([dialogs](https://github.com/barrowisp/MillenaireCultures/wiki/Monologs-and-Dialogs---applying-your-culture's-language#conversations-between-villagers-meeting-particular-criteria)) in the culture's language (optional)
 * unique [trade goods](https://github.com/barrowisp/MillenaireCultures/wiki/Trade-goods) (optional)
 * reputation benchmarks (optional?)
 * quests (optional)
+* entries in the Travel Book listing your culture's buildings, etc. (optional?)
+* descriptions of your culture's buildings, etc. in the Travel Book (optional)
+* in-game Help pages
+
 You may choose what to work on first, depending on your interests.  Files you will need to create include:
 * culture.txt
 * yournewculture_strings.txt
