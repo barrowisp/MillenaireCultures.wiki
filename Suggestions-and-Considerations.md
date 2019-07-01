@@ -1,3 +1,12 @@
+### Remember
+> rules are simple: 
+> * keep the entire thing within a cuboid which dimensions never change between upgrades
+> * never ever move chests after placing them
+> * make sure to have the requisite magic carpets that tell villagers where to do things, these can move
+> * make sure the village has a way to obtain every single block it can place, or a way to place these for free (dirt and leaves for example are always free)
+> * you can code (via easy text edit templates) the ways they craft and obtain these blocks after all the building which is the easy first step, but planning it in advance and keeping in mind while building is key
+> * every building needs a sign, every townhall needs a wall of signs. Signs cant move either.
+> that's... about it to start
 
 ### One person's tips
 > There's three goals with making a minecraft style: 
