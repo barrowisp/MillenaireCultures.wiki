@@ -1,6 +1,10 @@
+## Villagers thinking aloud
+see culture.sentences.txt
+
+## Create conversations in your culture's language
 copied from `Dialogs read-me.txt`
 
-## Explanation on dialogues:
+### Explanation on dialogues:
 
 "key" must be unique in this culture
 "weight" indicates the change that this dialogue will be selected (if valid)
