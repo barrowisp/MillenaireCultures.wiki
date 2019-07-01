@@ -6,7 +6,8 @@
 * [Normans](https://github.com/barrowisp/MillenaireCultures/wiki/culture.txt#normans)
 
 ## Byzantines
-`...\mods\millenaire\cultures\byzantines`
+find at `...\mods\millenaire\cultures\byzantines`
+
 qualifierSeparator=_
 knownCrop=grapes
 icon=winefancy
@@ -51,7 +52,8 @@ travelBookCategoryIcon=foreigntrade,cacauhaa
 
 
 ## Indians
-`...\mods\millenaire\cultures\indian`
+find at `...\mods\millenaire\cultures\indian`
+
 qualifierSeparator=_
 knownCrop=rice
 knownCrop=turmeric
@@ -96,7 +98,8 @@ travelBookCategoryIcon=playeritem,purse
 travelBookCategoryIcon=foreigntrade,cacauhaa
 
 ## Inuits
-`...\mods\millenaire\cultures\inuits`
+find at `...\mods\millenaire\cultures\inuits`
+
 qualifierSeparator=-
 knownHuntingDrop=seafood_raw
 knownHuntingDrop=wolfmeat_raw
@@ -141,7 +144,8 @@ travelBookCategoryIcon=playeritem,purse
 travelBookCategoryIcon=foreigntrade,cacauhaa
 
 ## Japanese
-`...\mods\millenaire\cultures\japanese`
+find at `...\mods\millenaire\cultures\japanese`
+
 qualifierSeparator=-
 knownCrop=rice
 icon=sake
@@ -185,7 +189,8 @@ travelBookCategoryIcon=playeritem,purse
 travelBookCategoryIcon=foreigntrade,cacauhaa
 
 ## Mayans
-`...\mods\millenaire\cultures\mayan`
+find at `...\mods\millenaire\cultures\mayan`
+
 knownCrop=maize
 icon=mayanmace
 
@@ -228,7 +233,8 @@ travelBookCategoryIcon=playeritem,purse
 travelBookCategoryIcon=foreigntrade,tripes
 
 ## Normans
-`...\mods\millenaire\cultures\norman`
+find at `...\mods\millenaire\cultures\norman`
+
 qualifierSeparator=-
 icon=calva
 knownCrop=sapling_appletree
@@ -253,7 +259,6 @@ travelbookTradeGoodCategory=tools
 travelbookTradeGoodCategory=weapons
 travelbookTradeGoodCategory=playeritem
 travelbookTradeGoodCategory=foreigntrade
-
 
 travelBookCategoryIcon=villager,normanshovel
 travelBookCategoryIcon=visitor,purse
