@@ -1,0 +1,1 @@
+see `...\.minecraft\Milleners\mods\millenaire\cultures\byzantines\namelists`, `...\.minecraft\Milleners\mods\millenaire\cultures\indian\namelists`, `...\.minecraft\Milleners\mods\millenaire\cultures\inuits\namelists`, etc
