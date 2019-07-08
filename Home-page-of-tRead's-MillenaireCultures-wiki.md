@@ -32,6 +32,6 @@ See [https://github.com/barrowisp/MillenaireCultures/wiki/Namelists](https://git
 
 ### Designating which buildings should be queued in which villages
 Inside a village file (for example, agriculture.txt), put a descriptive title for your village (for example, "name=Agricultural hamlet").  On the next line, put the name of your building.  For example, if I want the agricultural village to spawn with a forge_A.txt already-built as the focal point of the village-to-be, I'd type "centre=forge".
-![](https://imgur.com/CQLMD9x)
-![](https://imgur.com/vlTQngl)
+![](https://i.imgur.com/CQLMD9x.png)
+![](https://i.imgur.com/vlTQngl.png)
 There are, of course, a lot of other village parameters, but they have defaults, so you don't need to set them explicitly unless you want effects different from the default ones.
