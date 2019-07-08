@@ -42,3 +42,7 @@ Inside a village file (for example, agriculture.txt), put a descriptive title fo
 ![](https://i.imgur.com/vlTQngl.png)
 
 There are, of course, a lot of other village parameters, but they have defaults, so you don't need to set them explicitly unless you want effects different from the default ones.
+
+## Spawning your village
+Launch the game in Creative mode and look in the inventory tabs for the gold Summoning Wand item. [specifically, in the first Millénaire tab].  Take it and a normal block of gold.  Place the block on the ground, and right-click on the block with the Summoning Wand.  Scroll through the pages til you find the name of one of your villages on a button, with the name of your culture's folder below the button.  You can improve the way your culture shows up here by adding travelbook and string files.
+See [https://github.com/barrowisp/MillenaireCultures/wiki/Travel-Book](https://github.com/barrowisp/MillenaireCultures/wiki/Travel-Book) for more on this topic.
