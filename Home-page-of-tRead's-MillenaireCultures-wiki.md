@@ -8,6 +8,7 @@ This guide is far from complete, and borrows heavily from the official site's wi
 * a namelist for the village, represented by a text file named "villages.txt"
 
 
+
 ## Import/Export tool
 Launch the game in Creative mode and look in the inventory tabs for the red "import table" block. [specifically, in the custom Millénaire tab]
 Place the import table on the ground, right-click on the table, choose the Create new option, and start placing blocks (from Millénaire and/or vanilla creative tabs).  Try making a rectangular hut with 2-3 types of wood/stone, and a roof.  
@@ -18,11 +19,13 @@ Go find the exports folder inside millenaire-custom, and change the name of the 
 ![](https://i.imgur.com/ArW9YUY.png)
 
 
+
 ## Folder structure
 Inside millenaire-custom is a cultures folder; make a new folder there and name it for your culture (or whatever, for now).  Inside that, make 3 new folders: "buildings", "villages", and "namelists".  [is it important that they're lowercase?]
 ![](https://imgur.com/2gfX1zQ.png)
 
 See [https://github.com/barrowisp/MillenaireCultures/wiki/Creating-a-Custom-Culture](https://github.com/barrowisp/MillenaireCultures/wiki/Creating-a-Custom-Culture) for more on this topic.
+
 
 
 ### Buildings
@@ -32,11 +35,13 @@ Cut-paste your exported building .txt file AND .png file(s) into the new buildin
 See [https://github.com/barrowisp/MillenaireCultures/wiki/Building-design](https://github.com/barrowisp/MillenaireCultures/wiki/Building-design) for more on this topic.
 
 
+
 ### Villages
 Inside the villages folder, make a text file called whatever you want, one for each type of village (examples, agriculture.txt, military.txt, religion.txt)
 ![](https://i.imgur.com/XsVh824.png)
 
 See [https://github.com/barrowisp/MillenaireCultures/wiki/Village-design](https://github.com/barrowisp/MillenaireCultures/wiki/Village-design) for more on this topic.
+
 
 
 ### Namelists
@@ -48,12 +53,14 @@ Type one name on each line, then save and close the file.  This is what Milléna
 See [https://github.com/barrowisp/MillenaireCultures/wiki/Namelists](https://github.com/barrowisp/MillenaireCultures/wiki/Namelists) for more on this topic.
 
 
+
 ### Designating which buildings should be queued in which villages
 Inside a village file (for example, agriculture.txt), put a descriptive title for your village (for example, "name=Agricultural hamlet").  On the next line, put the name of your building.  For example, if I want the agricultural village to spawn with a forge_A.txt already-built as the focal point of the village-to-be, I'd type "centre=forge".
 ![](https://i.imgur.com/CQLMD9x.png)
 ![](https://i.imgur.com/vlTQngl.png)
 
 There are, of course, a lot of other village parameters, but they have defaults, so you don't need to set them explicitly unless you want effects different from the default ones.  Inside the millenaire folder is a Help folder; look there for the Village_Types.txt file for more on configurable village parameters.
+
 
 
 ## Spawning your village
