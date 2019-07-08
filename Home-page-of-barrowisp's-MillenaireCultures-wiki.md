@@ -1,6 +1,6 @@
 This guide is far from complete, and borrows heavily from the official site's wiki: 
-[https://millenaire.org/wiki/Millénaire_Wiki](https://millenaire.org/wiki/Mill%C3%A9naire_Wiki)
-Eventually the content from here might go there, but I wanted a backup, a version that couldn't be edited/deleted.
+[https://millenaire.org/wiki/Millénaire_Wiki](https://millenaire.org/wiki/Mill%C3%A9naire_Wiki).
+ Eventually the content from here might go there, but I wanted a backup -- a version that couldn't be edited/deleted.
 
 # Key elements of a new culture
 * at least 1 building, represented by a text file and image file, inside a folder named "buildings"
@@ -25,9 +25,9 @@ Inside the villages folder, make a text file called whatever you want, one for e
 See [https://github.com/barrowisp/MillenaireCultures/wiki/Village-design](https://github.com/barrowisp/MillenaireCultures/wiki/Village-design) for more on this topic.
 
 ### Namelists
-inside the namelists folder make a text file named "villages.txt".  Type one name on each line, then save and close the file.  This is what Millénaire will use to name each village, randomly drawing from the list in this file.
+Inside the namelists folder, make a text file named "villages.txt".  Type one name on each line, then save and close the file.  This is what Millénaire will use to name each village, randomly drawing from the list in this file.
 See [https://github.com/barrowisp/MillenaireCultures/wiki/Namelists](https://github.com/barrowisp/MillenaireCultures/wiki/Namelists) for more on this topic.
 
-### Linking buildings to villages
-Inside a village file (for example, agriculture.txt), put the name of your village (for example, "name=Timbuktu").  On the next line, put the name of your building.  For example, if I want the agricultural village to spawn with a forge_A.txt already-built as the focal point of the village-to-be, I'd type "centre=forge".
+### Designating which buildings should be queued in which villages
+Inside a village file (for example, agriculture.txt), put a descriptive title for your village (for example, "name=Agricultural hamlet").  On the next line, put the name of your building.  For example, if I want the agricultural village to spawn with a forge_A.txt already-built as the focal point of the village-to-be, I'd type "centre=forge".
 There are, of course, a lot of other village parameters, but they have defaults, so you don't need to set them explicitly unless you want effects different from the default ones.
