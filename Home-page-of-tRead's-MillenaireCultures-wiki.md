@@ -13,7 +13,7 @@ Place the import table on the ground, right-click on the table, choose the Creat
 Go find the exports folder inside millenaire-custom, and change the name of the file (for example, forge_A.txt and forge_A0.png).  It seems important to have the appended letters (A, B, C) uppercase. And your first, un-upgraded building should be ...A0, while an upgraded version would be ...A1, and so on.
 
 ## Folder structure
-Inside millenaire-custom is a cultures folder; make a new folder there and name it for your culture (or whatever, for now).  Inside that, make 3 new folders: "buildings", "villages", and "namelists".  [is it important that they're lowercase?]![](https://imgur.com/2gfX1zQ)
+Inside millenaire-custom is a cultures folder; make a new folder there and name it for your culture (or whatever, for now).  Inside that, make 3 new folders: "buildings", "villages", and "namelists".  [is it important that they're lowercase?]![](https://imgur.com/2gfX1zQ.png)
 See [https://github.com/barrowisp/MillenaireCultures/wiki/Creating-a-Custom-Culture](https://github.com/barrowisp/MillenaireCultures/wiki/Creating-a-Custom-Culture) for more on this topic.
 
 ### Buildings
