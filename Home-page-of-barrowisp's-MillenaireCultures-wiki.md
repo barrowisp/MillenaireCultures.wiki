@@ -14,15 +14,19 @@ Go find the exports folder inside millenaire-custom, and change the name of the 
 
 ## Folder structure
 Inside millenaire-custom is a cultures folder; make a new folder there and name it for your culture (or whatever, for now).  Inside that, make 3 new folders: "buildings", "villages", and "namelists".  [is it important that they're lowercase?]
+See [https://github.com/barrowisp/MillenaireCultures/wiki/Creating-a-Custom-Culture](https://github.com/barrowisp/MillenaireCultures/wiki/Creating-a-Custom-Culture) for more on this topic.
 
 ### Buildings
 Cut-paste your exported building .txt file AND .png file(s) into the new buildings folder.
+See [https://github.com/barrowisp/MillenaireCultures/wiki/Building-design](https://github.com/barrowisp/MillenaireCultures/wiki/Building-design) for more on this topic.
 
 ### Villages
 Inside the villages folder, make a text file called whatever you want, one for each type of village (examples, agriculture.txt, military.txt, religion.txt)
+See [https://github.com/barrowisp/MillenaireCultures/wiki/Village-design](https://github.com/barrowisp/MillenaireCultures/wiki/Village-design) for more on this topic.
 
 ### Namelists
 inside the namelists folder make a text file named "villages.txt".  Type one name on each line, then save and close the file.  This is what Millénaire will use to name each village, randomly drawing from the list in this file.
+See [https://github.com/barrowisp/MillenaireCultures/wiki/Namelists](https://github.com/barrowisp/MillenaireCultures/wiki/Namelists) for more on this topic.
 
 ### Linking buildings to villages
 Inside a village file (for example, agriculture.txt), put the name of your village (for example, "name=Timbuktu").  On the next line, put the name of your building.  For example, if I want the agricultural village to spawn with a forge_A.txt already-built as the focal point of the village-to-be, I'd type "centre=forge".
