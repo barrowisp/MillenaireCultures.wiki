@@ -1,0 +1,29 @@
+This guide is far from complete, and borrows heavily from the official site's wiki: 
+[https://millenaire.org/wiki/Millénaire_Wiki](https://millenaire.org/wiki/Mill%C3%A9naire_Wiki)
+Eventually the content from here might go there, but I wanted a backup, a version that couldn't be edited/deleted.
+
+# Key elements of a new culture
+* at least 1 building, represented by a text file and image file, inside a folder named "buildings"
+* at least 1 village, represented by a text file, inside a folder named "villages"
+* a namelist for the village, represented by a text file named "villages.txt"
+
+## Import/Export tool
+Launch the game in Creative mode and look in the inventory tabs for the red "import table" block. [specifically, in the custom Millénaire tab]
+Place the import table on the ground, right-click on the table, choose the Create new option, and start placing blocks (from Millénaire and/or vanilla creative tabs).  Try making a rectangular hut with 2-3 types of wood/stone, and a roof.  When you're halfway satisfied with your building, right-click the table again and choose Export.
+Go find the exports folder inside millenaire-custom, and change the name of the file (for example, forge_A.txt and forge_A0.png).  It seems important to have the appended letters (A, B, C) uppercase. And your first, un-upgraded building should be ...A0, while an upgraded version would be ...A1, and so on.
+
+## Folder structure
+Inside millenaire-custom is a cultures folder; make a new folder there and name it for your culture (or whatever, for now).  Inside that, make 3 new folders: "buildings", "villages", and "namelists".  [is it important that they're lowercase?]
+
+### Buildings
+Cut-paste your exported building .txt file AND .png file(s) into the new buildings folder.
+
+### Villages
+Inside the villages folder, make a text file called whatever you want, one for each type of village (examples, agriculture.txt, military.txt, religion.txt)
+
+### Namelists
+inside the namelists folder make a text file named "villages.txt".  Type one name on each line, then save and close the file.  This is what Millénaire will use to name each village, randomly drawing from the list in this file.
+
+### Linking buildings to villages
+Inside a village file (for example, agriculture.txt), put the name of your village (for example, "name=Timbuktu").  On the next line, put the name of your building.  For example, if I want the agricultural village to spawn with a forge_A.txt already-built as the focal point of the village-to-be, I'd type "centre=forge".
+There are, of course, a lot of other village parameters, but they have defaults, so you don't need to set them explicitly unless you want effects different from the default ones.
