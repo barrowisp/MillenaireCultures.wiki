@@ -13,7 +13,8 @@ Place the import table on the ground, right-click on the table, choose the Creat
 Go find the exports folder inside millenaire-custom, and change the name of the file (for example, forge_A.txt and forge_A0.png).  It seems important to have the appended letters (A, B, C) uppercase. And your first, un-upgraded building should be ...A0, while an upgraded version would be ...A1, and so on.
 
 ## Folder structure
-Inside millenaire-custom is a cultures folder; make a new folder there and name it for your culture (or whatever, for now).  Inside that, make 3 new folders: "buildings", "villages", and "namelists".  [is it important that they're lowercase?]![](https://imgur.com/2gfX1zQ.png)
+Inside millenaire-custom is a cultures folder; make a new folder there and name it for your culture (or whatever, for now).  Inside that, make 3 new folders: "buildings", "villages", and "namelists".  [is it important that they're lowercase?]
+![](https://imgur.com/2gfX1zQ.png)
 See [https://github.com/barrowisp/MillenaireCultures/wiki/Creating-a-Custom-Culture](https://github.com/barrowisp/MillenaireCultures/wiki/Creating-a-Custom-Culture) for more on this topic.
 
 ### Buildings
@@ -22,6 +23,7 @@ See [https://github.com/barrowisp/MillenaireCultures/wiki/Building-design](https
 
 ### Villages
 Inside the villages folder, make a text file called whatever you want, one for each type of village (examples, agriculture.txt, military.txt, religion.txt)
+![](https://i.imgur.com/XsVh824.png)
 See [https://github.com/barrowisp/MillenaireCultures/wiki/Village-design](https://github.com/barrowisp/MillenaireCultures/wiki/Village-design) for more on this topic.
 
 ### Namelists
@@ -30,4 +32,6 @@ See [https://github.com/barrowisp/MillenaireCultures/wiki/Namelists](https://git
 
 ### Designating which buildings should be queued in which villages
 Inside a village file (for example, agriculture.txt), put a descriptive title for your village (for example, "name=Agricultural hamlet").  On the next line, put the name of your building.  For example, if I want the agricultural village to spawn with a forge_A.txt already-built as the focal point of the village-to-be, I'd type "centre=forge".
+![](https://imgur.com/CQLMD9x)
+![](https://imgur.com/vlTQngl)
 There are, of course, a lot of other village parameters, but they have defaults, so you don't need to set them explicitly unless you want effects different from the default ones.
