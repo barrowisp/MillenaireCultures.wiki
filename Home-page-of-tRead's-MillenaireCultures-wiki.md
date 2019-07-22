@@ -37,7 +37,7 @@ See [https://github.com/barrowisp/MillenaireCultures/wiki/Building-design](https
 
 
 ### Villages
-Inside the villages folder, make a text file called whatever you want, one for each type of village (examples, agriculture.txt, military.txt, religion.txt)
+Inside the villages folder, make a text file called whatever you want, one for each type of village (examples: agriculture.txt, military.txt, religion.txt)
 ![](https://i.imgur.com/XsVh824.png)
 
 See [https://github.com/barrowisp/MillenaireCultures/wiki/Village-design](https://github.com/barrowisp/MillenaireCultures/wiki/Village-design) for more on this topic.
